@@ -1,4 +1,5 @@
 # Boîte à outils de gestion commerciale
+# Boîte à outils de gestion commerciale
 
 Projet individuel Python permettant de calculer :
 - La marge commerciale et le taux de marge
