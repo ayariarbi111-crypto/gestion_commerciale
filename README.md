@@ -1,8 +1,6 @@
 # Boîte à outils de gestion commerciale
 # Boîte à outils - Version principale
-=======
 # Boîte à outils - Version branche
->>>>>>> docs/readme-conflit
 # Boîte à outils de gestion commerciale
 
 Projet individuel Python permettant de calculer :
