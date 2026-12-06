@@ -1,4 +1,4 @@
-# Boîte à outils de gestion commerciale
+# Boîte à outils - Version principale
 # Boîte à outils de gestion commerciale
 
 Projet individuel Python permettant de calculer :
